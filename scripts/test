@@ -18,6 +18,7 @@ ignore_urls=(
   "https://reps.mozilla.org/e/maker-party-gujarat/"                                # dead
   "https://sayanchowdhury.dgplug.org/"                                             # dead
   "https://github.com/moby/moby/blob/master/CHANGELOG.md#180-2015-08-11"           # dead
+  "https://help.ubuntu.com/community/Boot-Repair"                                  # dead
   "https://www.ahduni.edu.in/"                                                     # ci-block
   "https://pythonexpress.in/"                                                      # ci-block
   "https://www.hackerearth.com"                                                    # ci-block
